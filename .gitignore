@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+_*.py
+*.mp4
+detections.json
+
+# Local-only notes (workflow phase 7)
+observe.md
+CLAUDE.md
